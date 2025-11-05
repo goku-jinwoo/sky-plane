@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paris - Luxury Skyways</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-plane-departure"></i>
+                    <span>Luxury Skyways</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="routes.html" class="nav-link">Flight Routes</a></li>
+                    <li><a href="index.html#booking" class="nav-link">Book a Flight</a></li>
+                    <li><a href="index.html#destinations" class="nav-link">Destinations</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="language-selector">
+                        <i class="fas fa-globe"></i>
+                        <select id="language">
+                            <option value="en">EN</option>
+                            <option value="fr">FR</option>
+                            <option value="es">ES</option>
+                            <option value="de">DE</option>
+                        </select>
+                    </div>
+                    <a href="#" class="btn-login">
+                        <i class="fas fa-user"></i>
+                        <span>Login</span>
+                    </a>
+                    <a href="index.html#booking" class="btn-primary">Book Now</a>
+                </div>
+
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="destination-hero" style="background-image: linear-gradient(rgba(10, 31, 68, 0.6), rgba(10, 31, 68, 0.6)), url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1600');">
+        <div class="container">
+            <div class="destination-hero-content">
+                <h1>Paris</h1>
+                <p class="hero-tagline">The City of Light</p>
+                <div class="destination-meta">
+                    <span><i class="fas fa-map-marker-alt"></i> France, Europe</span>
+                    <span><i class="fas fa-plane"></i> 15+ Airlines</span>
+                    <span><i class="fas fa-clock"></i> Direct Flights Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Destination -->
+    <section class="destination-about">
+        <div class="container">
+            <div class="about-content-wrapper">
+                <div class="about-text">
+                    <h2>Discover Paris</h2>
+                    <p class="lead">Paris, the capital of France, is one of the most iconic and romantic cities in the world. Known for its art, fashion, gastronomy, and culture, Paris offers an unforgettable experience for every traveler.</p>
+                    <p>From the magnificent Eiffel Tower to the artistic treasures of the Louvre Museum, Paris captivates visitors with its timeless beauty and elegance. Stroll along the Champs-Élysées, explore the charming Montmartre district, or enjoy a cruise on the Seine River.</p>
+                    <p>The city's café culture, world-class cuisine, and stunning architecture make it a must-visit destination. Whether you're interested in history, art, shopping, or simply soaking in the atmosphere, Paris has something magical for everyone.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <h3>2.2M</h3>
+                        <p>Population</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-language"></i>
+                        <h3>French</h3>
+                        <p>Language</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <h3>Euro (€)</h3>
+                        <p>Currency</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-thermometer-half"></i>
+                        <h3>15°C</h3>
+                        <p>Avg. Temperature</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Attractions -->
+    <section class="attractions-section">
+        <div class="container">
+            <h2 class="section-title">Top Attractions in Paris</h2>
+            <p class="section-subtitle">Explore the most iconic landmarks and experiences</p>
+            <div class="attractions-grid">
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Eiffel Tower</h3>
+                        <p>The iconic iron lattice tower standing 330 meters tall, offering breathtaking views of Paris from its observation decks.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 2-3 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> €25-30</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Louvre Museum</h3>
+                        <p>The world's largest art museum, home to thousands of works including the Mona Lisa and Venus de Milo.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 3-4 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> €17</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Arc de Triomphe</h3>
+                        <p>Historic monument honoring those who fought for France, located at the center of Place Charles de Gaulle.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 1-2 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> €13</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1550340499-a6c60fc8287c?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Notre-Dame Cathedral</h3>
+                        <p>Gothic masterpiece and one of the finest examples of French Gothic architecture in the world.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 1-2 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> Free</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1431274172761-fca41d930114?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Champs-Élysées</h3>
+                        <p>The most famous avenue in Paris, lined with luxury shops, cafés, and theaters leading to the Arc de Triomphe.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 2-3 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> Free</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1549144511-f099e773c147?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Sacré-Cœur Basilica</h3>
+                        <p>Beautiful white-domed basilica located at the summit of Montmartre, offering panoramic city views.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 1-2 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> Free</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Airlines Section -->
+    <section class="airlines-section">
+        <div class="container">
+            <h2 class="section-title">Airlines Flying to Paris</h2>
+            <p class="section-subtitle">Premium carriers offering direct flights to Paris Charles de Gaulle & Orly</p>
+            <div class="airlines-grid">
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Emirates_logo.svg/2560px-Emirates_logo.svg.png" alt="Emirates">
+                    </div>
+                    <h3>Emirates</h3>
+                    <p>Experience luxury with Emirates' award-winning service. Direct flights from Dubai with A380 aircraft featuring private suites and onboard lounge.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Daily Flights</span>
+                        <span><i class="fas fa-check"></i> A380 Service</span>
+                        <span><i class="fas fa-check"></i> Premium Lounge</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Air_France_Logo.svg/2560px-Air_France_Logo.svg.png" alt="Air France">
+                    </div>
+                    <h3>Air France</h3>
+                    <p>The flag carrier of France offering exceptional service. Experience French elegance with world-class cuisine and comfort.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Multiple Daily Flights</span>
+                        <span><i class="fas fa-check"></i> Modern Fleet</span>
+                        <span><i class="fas fa-check"></i> French Cuisine</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Lufthansa_Logo_2018.svg/2560px-Lufthansa_Logo_2018.svg.png" alt="Lufthansa">
+                    </div>
+                    <h3>Lufthansa</h3>
+                    <p>German efficiency meets premium comfort. Lufthansa offers excellent connectivity via Frankfurt and Munich hubs.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Frequent Flights</span>
+                        <span><i class="fas fa-check"></i> Star Alliance</span>
+                        <span><i class="fas fa-check"></i> Business Class</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/British_Airways_logo.svg/2560px-British_Airways_logo.svg.png" alt="British Airways">
+                    </div>
+                    <h3>British Airways</h3>
+                    <p>UK's flagship airline with extensive European network. Enjoy British hospitality and excellent connectivity through London.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Daily Service</span>
+                        <span><i class="fas fa-check"></i> Club World</span>
+                        <span><i class="fas fa-check"></i> Avios Rewards</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section class="travel-tips-section">
+        <div class="container">
+            <h2 class="section-title">Travel Tips for Paris</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Best Time to Visit</h3>
+                    <p>April to June and September to October offer pleasant weather and fewer crowds. Summer (July-August) is peak season.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-subway"></i>
+                    </div>
+                    <h3>Getting Around</h3>
+                    <p>The Paris Metro is efficient and affordable. Consider getting a Paris Visite pass for unlimited travel on public transport.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Dining</h3>
+                    <p>Try authentic French cuisine at local bistros. Make reservations for popular restaurants. Tipping is appreciated but not mandatory.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Shopping</h3>
+                    <p>Visit Galeries Lafayette and Le Marais for fashion. Tax refunds are available for non-EU residents on purchases over €175.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Explore Paris?</h2>
+                <p>Book your flight to the City of Light today and experience the magic of Paris</p>
+                <div class="cta-buttons">
+                    <a href="index.html#booking" class="btn-cta-primary">Book Your Flight</a>
+                    <a href="index.html#destinations" class="btn-cta-secondary">Explore More Destinations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-plane-departure"></i>
+                        <span>Luxury Skyways</span>
+                    </div>
+                    <p>Experience the world's finest air travel with unparalleled comfort and service.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#booking">Book a Flight</a></li>
+                        <li><a href="#">Manage Booking</a></li>
+                        <li><a href="#">Flight Status</a></li>
+                        <li><a href="#">Check-in</a></li>
+                        <li><a href="#">Baggage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="#">Corporate</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Aviation Blvd<br>Sky City, SC 12345</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (800) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@luxuryskyways.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxury Skyways. All rights reserved.</p>
+                <div class="footer-language">
+                    <i class="fas fa-globe"></i>
+                    <select>
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="es">Español</option>
+                        <option value="de">Deutsch</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

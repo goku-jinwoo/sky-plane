@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai - Luxury Skyways</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-plane-departure"></i>
+                    <span>Luxury Skyways</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="routes.html" class="nav-link">Flight Routes</a></li>
+                    <li><a href="index.html#booking" class="nav-link">Book a Flight</a></li>
+                    <li><a href="index.html#destinations" class="nav-link">Destinations</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="language-selector">
+                        <i class="fas fa-globe"></i>
+                        <select id="language">
+                            <option value="en">EN</option>
+                            <option value="fr">FR</option>
+                            <option value="es">ES</option>
+                            <option value="de">DE</option>
+                        </select>
+                    </div>
+                    <a href="#" class="btn-login">
+                        <i class="fas fa-user"></i>
+                        <span>Login</span>
+                    </a>
+                    <a href="index.html#booking" class="btn-primary">Book Now</a>
+                </div>
+
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="destination-hero" style="background-image: linear-gradient(rgba(10, 31, 68, 0.6), rgba(10, 31, 68, 0.6)), url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600');">
+        <div class="container">
+            <div class="destination-hero-content">
+                <h1>Dubai</h1>
+                <p class="hero-tagline">Luxury & Innovation</p>
+                <div class="destination-meta">
+                    <span><i class="fas fa-map-marker-alt"></i> United Arab Emirates, Middle East</span>
+                    <span><i class="fas fa-plane"></i> 20+ Airlines</span>
+                    <span><i class="fas fa-clock"></i> Direct Flights Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Destination -->
+    <section class="destination-about">
+        <div class="container">
+            <div class="about-content-wrapper">
+                <div class="about-text">
+                    <h2>Discover Dubai</h2>
+                    <p class="lead">Dubai is a mesmerizing fusion of ancient traditions and cutting-edge innovation. This magnificent emirate has transformed from a modest fishing village into one of the world's most luxurious and futuristic destinations.</p>
+                    <p>Home to the world's tallest building, largest shopping mall, and most luxurious hotels, Dubai represents the pinnacle of modern architecture and hospitality. Experience the thrill of indoor skiing in the desert, shop at world-class malls, or explore traditional souks filled with gold and spices.</p>
+                    <p>From the stunning Burj Khalifa to the luxurious Burj Al Arab, from desert safaris to pristine beaches, Dubai offers an unparalleled blend of adventure, luxury, and culture. The city's tax-free shopping, world-class dining, and year-round sunshine make it an irresistible destination for travelers worldwide.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <h3>3.5M</h3>
+                        <p>Population</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-language"></i>
+                        <h3>Arabic</h3>
+                        <p>Language</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <h3>AED (د.إ)</h3>
+                        <p>Currency</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-thermometer-half"></i>
+                        <h3>30°C</h3>
+                        <p>Avg. Temperature</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Attractions -->
+    <section class="attractions-section">
+        <div class="container">
+            <h2 class="section-title">Top Attractions in Dubai</h2>
+            <p class="section-subtitle">Explore the most iconic landmarks and experiences</p>
+            <div class="attractions-grid">
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Burj Khalifa</h3>
+                        <p>The world's tallest building standing at 828 meters. Enjoy breathtaking views from the observation deck on the 124th and 148th floors.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 2-3 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> 149-370 AED</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Burj Al Arab</h3>
+                        <p>The world's most luxurious hotel, shaped like a sail. Experience unparalleled opulence with afternoon tea or fine dining.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 2-3 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> From 600 AED</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Dubai Mall</h3>
+                        <p>The world's largest shopping and entertainment destination with over 1,200 stores, an aquarium, ice rink, and cinema.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 4-6 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> Free Entry</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Palm Jumeirah</h3>
+                        <p>An artificial archipelago shaped like a palm tree, home to luxury hotels, residences, and the famous Atlantis resort.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> Half day</span>
+                            <span><i class="fas fa-ticket-alt"></i> Varies</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1546412414-e1885259563a?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Desert Safari</h3>
+                        <p>Experience thrilling dune bashing, camel riding, sandboarding, and traditional Bedouin entertainment under the stars.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 6-7 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> 200-300 AED</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-image" style="background-image: url('https://images.unsplash.com/photo-1605106702842-01a887a31122?w=800');">
+                    </div>
+                    <div class="attraction-content">
+                        <h3>Dubai Marina</h3>
+                        <p>A stunning waterfront district with skyscrapers, luxury yachts, fine dining restaurants, and a vibrant nightlife scene.</p>
+                        <div class="attraction-meta">
+                            <span><i class="fas fa-clock"></i> 3-4 hours</span>
+                            <span><i class="fas fa-ticket-alt"></i> Free</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Airlines Section -->
+    <section class="airlines-section">
+        <div class="container">
+            <h2 class="section-title">Airlines Flying to Dubai</h2>
+            <p class="section-subtitle">Premium carriers offering direct flights to Dubai International Airport</p>
+            <div class="airlines-grid">
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Emirates_logo.svg/2560px-Emirates_logo.svg.png" alt="Emirates">
+                    </div>
+                    <h3>Emirates</h3>
+                    <p>Dubai's flagship carrier offering world-class service. Fly on the luxurious A380 with private suites, onboard shower spas, and the famous Emirates bar.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Multiple Daily Flights</span>
+                        <span><i class="fas fa-check"></i> A380 & Boeing 777</span>
+                        <span><i class="fas fa-check"></i> Premium Lounges</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Flydubai_logo_%282017%29.svg/2560px-Flydubai_logo_%282017%29.svg.png" alt="Flydubai">
+                    </div>
+                    <h3>Flydubai</h3>
+                    <p>Dubai's low-cost carrier offering excellent value with modern aircraft. Perfect connectivity across Middle East, Africa, and Asia.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Budget Friendly</span>
+                        <span><i class="fas fa-check"></i> Modern Boeing Fleet</span>
+                        <span><i class="fas fa-check"></i> Extensive Network</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Qatar_Airways_Logo.svg/2560px-Qatar_Airways_Logo.svg.png" alt="Qatar Airways">
+                    </div>
+                    <h3>Qatar Airways</h3>
+                    <p>Award-winning airline with exceptional service. Enjoy the famous Qsuite business class and seamless connections via Doha.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> 5-Star Airline</span>
+                        <span><i class="fas fa-check"></i> Qsuite Business</span>
+                        <span><i class="fas fa-check"></i> Global Network</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+                <div class="airline-card">
+                    <div class="airline-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/British_Airways_logo.svg/2560px-British_Airways_logo.svg.png" alt="British Airways">
+                    </div>
+                    <h3>British Airways</h3>
+                    <p>Direct flights from London with British hospitality. Enjoy excellent connectivity and comfortable cabins on modern aircraft.</p>
+                    <div class="airline-features">
+                        <span><i class="fas fa-check"></i> Daily Flights</span>
+                        <span><i class="fas fa-check"></i> Club World</span>
+                        <span><i class="fas fa-check"></i> Avios Rewards</span>
+                    </div>
+                    <a href="index.html#booking" class="btn-airline">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section class="travel-tips-section">
+        <div class="container">
+            <h2 class="section-title">Travel Tips for Dubai</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Best Time to Visit</h3>
+                    <p>November to March offers pleasant weather (20-30°C). Avoid summer months (June-August) when temperatures exceed 40°C.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-subway"></i>
+                    </div>
+                    <h3>Getting Around</h3>
+                    <p>Dubai Metro is efficient and affordable. Taxis and ride-sharing apps like Uber and Careem are readily available throughout the city.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3>Cultural Respect</h3>
+                    <p>Dress modestly in public areas, especially in traditional neighborhoods. Respect local customs during Ramadan and religious sites.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Shopping</h3>
+                    <p>Enjoy tax-free shopping at malls and souks. Dubai Shopping Festival (January-February) offers incredible deals and entertainment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Explore Dubai?</h2>
+                <p>Book your flight to the city of luxury and innovation today</p>
+                <div class="cta-buttons">
+                    <a href="index.html#booking" class="btn-cta-primary">Book Your Flight</a>
+                    <a href="index.html#destinations" class="btn-cta-secondary">Explore More Destinations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-plane-departure"></i>
+                        <span>Luxury Skyways</span>
+                    </div>
+                    <p>Experience the world's finest air travel with unparalleled comfort and service.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#booking">Book a Flight</a></li>
+                        <li><a href="#">Manage Booking</a></li>
+                        <li><a href="#">Flight Status</a></li>
+                        <li><a href="#">Check-in</a></li>
+                        <li><a href="#">Baggage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="#">Corporate</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Aviation Blvd<br>Sky City, SC 12345</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (800) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@luxuryskyways.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxury Skyways. All rights reserved.</p>
+                <div class="footer-language">
+                    <i class="fas fa-globe"></i>
+                    <select>
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="es">Español</option>
+                        <option value="de">Deutsch</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
